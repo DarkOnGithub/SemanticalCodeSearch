@@ -1,6 +1,6 @@
 # SemanticalCodeSearch
 
-**SemanticalCodeSearch** is a semantic search engine and structural analysis tool for codebases. It combines tree-sitter parsing, knowledge graph extraction, and modern LLM retrieval techniques.
+Semantic and structural code search engine combining vector embeddings, Tree-sitter, and knowledge graphs.
 
 ## Key Features
 
